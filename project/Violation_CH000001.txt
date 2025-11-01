@@ -1,0 +1,9 @@
+VIOLATION REPORT
+================
+Challan No: CH000001
+Vehicle: TN14X564
+Violation: Accident
+Fine: $25000.0
+Status: Paid
+Officer: rakesh kumar
+Report Date: Sun Sep 28 16:49:11 IST 2025
